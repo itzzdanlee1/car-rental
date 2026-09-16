@@ -49,4 +49,10 @@ public class Reservation {
     @JoinColumn(name = "branch_id", nullable = false)
     private Branch branch;
 
+    @Column
+    private String paymentReference;
+
+    @Column
+    private String paymentStatus;
+
 }
